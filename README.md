@@ -23,4 +23,4 @@ A collection of real-world animation examples built with Jetpack Compose — fro
 
 ## 🎥 Animation Preview
 
-![Compose Animations](https://github.com/Gaballah10/animate-compose/raw/master/app/src/main/res/drawable/animation_video.mp4)
+<video src="https://github.com/Gaballah10/animate-compose/raw/master/screenshots/animation_video.mp4" controls width="320"></video>
